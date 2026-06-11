@@ -1,13 +1,21 @@
-import { Button } from "@/src/components/ui/button";
-import { Input } from "@/src/components/ui/input";
+import { Button, buttonVariants } from "@/src/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/src/components/ui/card";
+import Link from "next/link";
 
 
 export default function Home() {
   return (
-   <>
-    <h1 className="text-3xl font-bold underline ">Hello world!</h1>
-    <Button > Duler</Button>
-    <Input />
-    </>
+   <Card>
+
+    <CardHeader>  
+      <CardTitle>URL : /</CardTitle>
+    </CardHeader>
+    <CardContent>
+
+    <Link href="/admin" className= {buttonVariants({size:"lg", variant:"secondary"})}>
+      /admin
+    </Link>
+    </CardContent>
+    </Card>
   );
 }
